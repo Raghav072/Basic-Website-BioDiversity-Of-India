@@ -1,0 +1,61 @@
+/* WildRoots - shared beginner-friendly styles */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #26372c;
+    background: #f7f8f3;
+}
+header { background: #173d2b; padding: 14px 7%; }
+.navbar { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+.logo { color: white; font-size: 25px; }
+.navbar ul { display: flex; flex-wrap: wrap; gap: 20px; list-style: none; }
+.navbar a { color: white; text-decoration: none; font-weight: bold; }
+.navbar a:hover, .navbar a.active { color: #bce3a8; }
+.hero {
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 45px 7%;
+    color: white;
+    background: linear-gradient(rgba(0,0,0,.48), rgba(0,0,0,.48)), url("images/forest-hero.jpg") center/cover;
+}
+.hero h1 { font-size: clamp(32px, 5vw, 50px); margin-bottom: 12px; }
+.hero p { max-width: 700px; margin: 0 auto 22px; font-size: 18px; }
+.button {
+    display: inline-block; padding: 11px 20px; border: 0; border-radius: 5px;
+    background: #6b9b54; color: white; text-decoration: none; cursor: pointer; font-size: 16px;
+}
+.button:hover { background: #4d783b; }
+.section { padding: 55px 7%; text-align: center; }
+.section h2 { color: #245238; font-size: 30px; margin-bottom: 12px; }
+.intro { max-width: 780px; margin: 0 auto 28px; }
+.cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; margin-top: 28px; }
+.card {
+    width: 280px; overflow: hidden; text-align: left; background: white;
+    border-radius: 8px; box-shadow: 0 3px 12px rgba(0,0,0,.10);
+}
+.card img { display: block; width: 100%; height: 185px; object-fit: cover; }
+.card h3 { color: #245238; padding: 12px 15px 4px; }
+.card p { padding: 0 15px 18px; }
+.soft { background: #eaf0e5; }
+.content-grid {
+    max-width: 1000px; margin: 28px auto 0; display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; text-align: left;
+}
+.content-grid img { width: 100%; height: 260px; object-fit: cover; border-radius: 8px; }
+.content-grid h3 { color: #245238; margin: 8px 0; }
+.tips { max-width: 850px; margin: 28px auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; text-align: left; }
+.tip { background: white; border-left: 4px solid #6b9b54; padding: 18px; border-radius: 5px; }
+.tip h3 { color: #245238; margin-bottom: 5px; }
+.message { min-height: 28px; margin-top: 12px; color: #245238; font-weight: bold; }
+footer { background: #173d2b; color: white; text-align: center; padding: 27px 15px; }
+footer p { color: #d3dfd4; font-size: 14px; }
+@media (max-width: 650px) {
+    .navbar { flex-direction: column; }
+    .navbar ul { justify-content: center; gap: 12px; }
+    .content-grid, .tips { grid-template-columns: 1fr; }
+}
